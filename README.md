@@ -10,10 +10,11 @@ Public download mirror for ModSift releases. ModSift is a desktop tool that show
 
 Get the newest build from the [Releases](https://github.com/HagiCode-org/ModSift.Release/releases) page. Each release carries:
 
-- `ModSift-linux-x64-<version>.zip`: Linux x64
-- `ModSift-win32-x64-<version>.zip`: Windows x64
+- `ModSift-linux-x64-<version>.zip` and `ModSift-<version>-linux-x64.tar.gz`, plus an `.AppImage`: Linux x64
+- `ModSift-win32-x64-<version>.zip`, a `Setup` installer `.exe`, and a portable `.exe`: Windows x64
+- `ModSift-win-x64-<version>-unsigned.msix`: the unsigned Microsoft Store package (the Store signs it)
 
-Unzip the archive and run the app. ModSift reads Steam Workshop content on your own machine and scans it offline.
+Unzip a zip archive and run the app, or run the installer or the portable `.exe`. ModSift reads Steam Workshop content on your own machine and scans it offline.
 
 ## About this repository
 
