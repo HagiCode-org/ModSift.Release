@@ -1,0 +1,27 @@
+# ModSift.Release
+
+[English](./README.md)
+
+ModSift 的公开下载镜像。ModSift 是一个面向 PC 游戏模组的安全扫描桌面工具:在你启用模组之前,列出模组里有哪些值得留意的 API 调用和代码位置,由你自己决定是否启用。规则命中不代表模组有恶意。它读取《逃离鸭科夫》和《深空当铺》的 Steam 创意工坊模组。
+
+**[发布页](https://github.com/HagiCode-org/ModSift.Release/releases)** · **[文档](https://github.com/HagiCode-org/ModSift.Docs)**
+
+## 下载
+
+在[发布页](https://github.com/HagiCode-org/ModSift.Release/releases)获取最新版本。每个版本包含:
+
+- `ModSift-linux-x64-<version>.zip`:Linux x64
+- `ModSift-win32-x64-<version>.zip`:Windows x64
+
+解压后运行即可。ModSift 在你自己的电脑上读取创意工坊内容,并离线扫描。
+
+## 关于本仓库
+
+- 本仓库只放下载文件。应用代码在别处开发,不在这里公开。
+- 发布文件由同一版本标签的构建复制而来,所以本页版本与构建一致。
+- ModSift 的许可证尚未决定。除下载并运行已发布的构建外,本仓库不授予其他许可。
+
+## 链接
+
+- 文档:<https://github.com/HagiCode-org/ModSift.Docs>
+- Hagicode:<https://hagicode.com>
