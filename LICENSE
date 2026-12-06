@@ -1,0 +1,55 @@
+ModSift Proprietary Software License
+
+Copyright (c) 2026 newbe36524. All rights reserved.
+
+ModSift (the "Software") is proprietary software. Having access to its source
+code, in this repository or anywhere else, does not grant you any license to it.
+
+1. Permitted use
+
+   You may download the official release builds of the Software that the
+   copyright holder publishes, and install and run them for your own use.
+
+2. Restrictions
+
+   Except as permitted by section 1, or by law that cannot be waived by
+   agreement, you may not:
+
+   - copy, modify, adapt or create derivative works of the Software or its
+     source code;
+   - distribute, publish, sublicense, sell, rent or lend the Software or any
+     part of it;
+   - reverse engineer, decompile or disassemble the Software;
+   - remove or change any copyright, license or attribution notice in it.
+
+3. Third-party components
+
+   The Software includes third-party components. They stay under their own
+   licenses, which are listed in THIRD-PARTY-NOTICES.md. This license does not
+   limit the rights those licenses give you.
+
+4. Mods and game content
+
+   The Software handles mods and game files that belong to their authors and
+   publishers. This license gives you no rights to them.
+
+5. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE AND NON-INFRINGEMENT.
+
+6. Limitation of liability
+
+   TO THE EXTENT THE LAW ALLOWS, THE COPYRIGHT HOLDER IS NOT LIABLE FOR ANY CLAIM
+   OR DAMAGES ARISING FROM THE SOFTWARE OR ITS USE.
+
+7. Termination
+
+   This license ends automatically if you break any of its terms. Then you must
+   stop using the Software and delete your copies.
+
+Code from SuperDucky
+
+   Parts of the Software were copied from SuperDucky, which has the same copyright
+   holder and is licensed under the same terms (see NOTICE).

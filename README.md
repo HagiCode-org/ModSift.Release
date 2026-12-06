@@ -19,7 +19,7 @@ Unzip the archive and run the app. ModSift reads Steam Workshop content on your 
 
 - This repository holds downloads only. The application code is developed elsewhere and is not published here.
 - Release assets are copied here from the build of the same version tag, so the version on this page matches the build.
-- The ModSift licence is not decided yet. Nothing in this repository grants a licence beyond downloading and running the published builds.
+- ModSift is proprietary software, all rights reserved. You may download and run the published builds; see [LICENSE](./LICENSE).
 
 ## Links
 
