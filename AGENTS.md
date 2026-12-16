@@ -1,12 +1,12 @@
 # AGENTS.md
 
-Guidance for AI coding agents working on ModSift.Release, the public download mirror for ModSift builds. It holds the readmes, the license and the release downloads. It holds no application code.
+Guidance for AI coding agents working on ModSift.Release, the public download mirror for ModSift builds. It holds the readmes, the license and the sync workflow. Release downloads are attached to GitHub releases, not committed. It holds no application code.
 
 ## Workflow
 
 This repository follows the `local-hub-source` form. `origin` is the NAS Gitea copy, and `github` is this GitHub repository (`HagiCode-org/ModSift.Release`). Commit on `main` and run `git push origin main`; the `sync-main` workflow in `.gitea/workflows/` then fast-forwards GitHub's `main`. Do not push to the `github` remote yourself, and do not force-push.
 
-Commit messages use Conventional Commits. The existing commits end with a `Co-Authored-By: Hagicode <noreply@hagicode.com>` trailer; keep it.
+Commit messages use Conventional Commits. Most existing commits end with a `Co-Authored-By: Hagicode <noreply@hagicode.com>` trailer; keep it on new commits.
 
 ## What lives here
 
