@@ -13,6 +13,7 @@ Commit messages use Conventional Commits. Most existing commits end with a `Co-A
 - `README.md` (English) and `README_cn.md` (Chinese). Keep the two in step when you change either one.
 - `LICENSE`: ModSift's proprietary license, all rights reserved. Do not relicense or reword it without the owner's decision.
 - `.gitea/workflows/sync-main.yml`: keeps GitHub's `main` equal to this repository's `main` on the NAS. Fast-forward only, no force. Do not edit it without the owner's decision.
+- `.hagicode/project.yaml`: declares the `local-hub-source` workflow form for the `hagicode-extend` skill kit, as described under Workflow.
 - Release downloads. These are not committed here. The `sync-public-release` job of `ModSift/.github/workflows/build.yml` copies them from the matching ModSift tag build, using the `GH_PAT` secret (exposed to the job as `MIRROR_TOKEN`).
 
 ## Rules
