@@ -12,9 +12,12 @@ Get the newest build from the [Releases](https://github.com/HagiCode-org/ModSift
 
 - `ModSift-linux-x64-<version>.zip` and `ModSift-<version>-linux-x64.tar.gz`, plus an `.AppImage`: Linux x64
 - `ModSift-win32-x64-<version>.zip`, a `Setup` installer `.exe`, and a portable `.exe`: Windows x64
+- `ModSift-<version>-arm64.dmg` (Apple silicon) and `ModSift-<version>-x64.dmg` (Intel): macOS
 - `ModSift-win-x64-<version>-unsigned.msix`: the unsigned Microsoft Store package (the Store signs it)
 
 Unzip a zip archive and run the app, or run the installer or the portable `.exe`. ModSift reads Steam Workshop content on your own machine and scans it offline.
+
+The macOS build is not signed or notarized, so macOS blocks it the first time. Open "System Settings → Privacy & Security" and click "Open Anyway", or run `xattr -dr com.apple.quarantine /Applications/ModSift.app`.
 
 ## About this repository
 
